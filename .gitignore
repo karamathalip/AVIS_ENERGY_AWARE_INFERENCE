@@ -10,10 +10,10 @@ llama.cpp/
 *.o
 *.out
 a.out
-avis
-compile
-data_run
-data_set
+/avis
+/compile
+/data_run
+/data_set
 .env
 .DS_Store
 CMakeCache.txt
